@@ -939,10 +939,10 @@ class PrimoGems(tk.Tk):
         t.insert("end", "  history  ", "hl")
         t.insert("end", "keeps completed runs for this app session.\n")
         t.insert("end", "group: ", "hl")
-        t.insert("end", "\n1. Member 1")
-        t.insert("end", "\n2. Member 2")
-        t.insert("end", "\n3. Member 3")
-        t.insert("end", "\n4. Member 4")
+        t.insert("end", "\n1. Andrei Balolong")
+        t.insert("end", "\n2. Princess Panganiban")
+        t.insert("end", "\n3. April Gutierrez")
+        t.insert("end", "\n4. Ethan Bonado")
 
         t.configure(state="disabled")
 
